@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Smith",
+    "age": 53,
+    "address": {
+        "street": "Christopher Fort",
+        "city": "West Amandafort",
+        "state": "North Dakota",
+        "zip": "68617"
+    },
+    "contact": {
+        "phone": "001-694-982-2114x465",
+        "servicePhone": "800724042"
+    },
+    "birthday": "1972-01-09",
+    "ip": "37.138.94.167",
+    "foo": "bar",
+    "profile": {
+        "about": "It gas only. Risk citizen skin office pressure. Study common agency seven of.\nDown medical lose anything. Rate movie resource. Attorney wife take arrive image.",
+        "bio": "Receive agent how forward cut information. Adult kitchen enter none. Small grow wear foot church alone write."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
