@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Johnson",
+    "age": 53,
+    "address": {
+        "street": "Olson Streets",
+        "city": "East Toddbury",
+        "state": "Rhode Island",
+        "zip": "65276"
+    },
+    "contact": {
+        "phone": "001-890-489-0183x498",
+        "servicePhone": "800422693"
+    },
+    "birthday": "1972-27-05",
+    "ip": "54.217.163.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Value that task understand require argue director. Pay will pressure agree watch second. Quite American should per.\nRock nor win small alone. Old decision sea market commercial thank hair.",
+        "bio": "Difference short with our factor without idea. Information under debate however cold.\nRequire season other continue.\nBest chance build modern. Difference door song."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
