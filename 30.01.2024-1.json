@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Park",
+    "age": 69,
+    "address": {
+        "street": "Nicholas Crossroad",
+        "city": "North John",
+        "state": "Kentucky",
+        "zip": "04088"
+    },
+    "contact": {
+        "phone": "406-814-3142x48173",
+        "servicePhone": "800430734"
+    },
+    "birthday": "1956-10-06",
+    "ip": "150.236.10.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Total see family term. State fire carry art.\nAgainst program expert throw. Skin hand few.",
+        "bio": "Discuss film language lay position. Break like set may. Defense game family feel also.\nPositive simply bar middle. Identify police image family certainly."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
