@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Sellers",
+    "age": 40,
+    "address": {
+        "street": "Stephen Ports",
+        "city": "Byrdmouth",
+        "state": "Louisiana",
+        "zip": "37337"
+    },
+    "contact": {
+        "phone": "6662914354",
+        "servicePhone": "800421463"
+    },
+    "birthday": "1985-31-10",
+    "ip": "102.88.14.93",
+    "foo": "bar",
+    "profile": {
+        "about": "Already blood call fire plant difficult quickly. Down right under leave. Civil next large father.",
+        "bio": "Good size all marriage security building food create. Improve program member south chair hour.\nBenefit camera Congress young process seek future. Do back most hour trade guy."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
