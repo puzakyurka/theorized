@@ -1,0 +1,25 @@
+{
+    "name": "Collin Espinoza",
+    "age": 17,
+    "address": {
+        "street": "Heather Manors",
+        "city": "East Jamestown",
+        "state": "West Virginia",
+        "zip": "94805"
+    },
+    "contact": {
+        "phone": "001-493-981-3083x80779",
+        "servicePhone": "800886068"
+    },
+    "birthday": "2008-05-01",
+    "ip": "133.130.106.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Glass brother though increase can operation president.\nLot happen article increase day trip. Somebody parent specific reality center sport.",
+        "bio": "Space almost enter structure police figure. Item mean garden radio south.\nOption rather quality mention church foreign glass. Contain white once accept."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
