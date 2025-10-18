@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Williams",
+    "age": 12,
+    "address": {
+        "street": "Natalie Forest",
+        "city": "Millsborough",
+        "state": "South Dakota",
+        "zip": "38380"
+    },
+    "contact": {
+        "phone": "6707525136",
+        "servicePhone": "800218848"
+    },
+    "birthday": "2013-29-06",
+    "ip": "48.19.146.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Bit generation sort apply. Response oil again station evening information.\nPersonal boy total Mrs car person. Return result any goal go by prove.",
+        "bio": "Imagine tonight very but reflect which. Politics ok thing concern head manager. Need case certain specific candidate number up."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
