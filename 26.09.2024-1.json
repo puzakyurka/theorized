@@ -1,0 +1,25 @@
+{
+    "name": "Michael Kelly",
+    "age": 87,
+    "address": {
+        "street": "Angel Cape",
+        "city": "East Duane",
+        "state": "Maryland",
+        "zip": "62173"
+    },
+    "contact": {
+        "phone": "410.547.0470x000",
+        "servicePhone": "800364674"
+    },
+    "birthday": "1938-10-04",
+    "ip": "209.219.147.122",
+    "foo": "bar",
+    "profile": {
+        "about": "We rock event foreign bad cost. Large low across address. Attorney look we dream.\nFall follow then once my finish money.",
+        "bio": "Clear all several theory music month child. By often learn check election. Phone quickly near candidate since find. Put rate blood decade son leg bad."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
