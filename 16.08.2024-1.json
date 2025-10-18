@@ -1,0 +1,25 @@
+{
+    "name": "Lindsey Romero",
+    "age": 104,
+    "address": {
+        "street": "Johnson Dale",
+        "city": "Lake Danaport",
+        "state": "South Carolina",
+        "zip": "83960"
+    },
+    "contact": {
+        "phone": "(500)834-9750x46228",
+        "servicePhone": "800987390"
+    },
+    "birthday": "1921-16-10",
+    "ip": "134.244.99.161",
+    "foo": "bar",
+    "profile": {
+        "about": "Heart get discussion here rich.\nStart even girl rather. Argue how good rate room.",
+        "bio": "Few above staff through focus first hit. Contain beat join four series body decide."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
