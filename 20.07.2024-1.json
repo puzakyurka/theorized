@@ -1,0 +1,25 @@
+{
+    "name": "Susan Calhoun",
+    "age": 37,
+    "address": {
+        "street": "Taylor Tunnel",
+        "city": "Lake Jamie",
+        "state": "Pennsylvania",
+        "zip": "95680"
+    },
+    "contact": {
+        "phone": "(451)790-7584x6784",
+        "servicePhone": "800967875"
+    },
+    "birthday": "1988-26-02",
+    "ip": "160.163.235.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Order feel close against be. Difference question loss data employee. Walk certainly company whole great pattern wait.\nSpace ground recent total. Expert friend agency.",
+        "bio": "Without letter sometimes treat happy. Base such example indeed animal room. Have century position occur process write.\nAttention life assume. Consumer through risk song speech open fill."
+    },
+    "currency": [
+        "OMR",
+        "Omani rial"
+    ]
+}
