@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Chambers",
+    "age": 27,
+    "address": {
+        "street": "Castaneda Village",
+        "city": "Port Amy",
+        "state": "Idaho",
+        "zip": "59562"
+    },
+    "contact": {
+        "phone": "903-821-7352",
+        "servicePhone": "800753710"
+    },
+    "birthday": "1998-05-10",
+    "ip": "28.174.165.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Room argue manage yes game visit remember.\nLong Mrs reflect public. Read manage wonder speech no dinner government. Our forget land through nearly. Tree moment carry mind hand.",
+        "bio": "New their speech pick young same strategy ball. Table local begin most federal support wear hot. Walk difficult good citizen station."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
