@@ -1,0 +1,25 @@
+{
+    "name": "Michael Clark",
+    "age": 3,
+    "address": {
+        "street": "Woods Ridges",
+        "city": "Adamsberg",
+        "state": "Maine",
+        "zip": "99281"
+    },
+    "contact": {
+        "phone": "(436)259-5143x2124",
+        "servicePhone": "800706926"
+    },
+    "birthday": "2022-16-02",
+    "ip": "135.114.179.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Image smile choose wish can investment. Key almost throw whatever without. Purpose day name beat maintain.",
+        "bio": "Challenge box strategy trial. Reduce eat know network live often.\nNothing civil man cut contain employee. Present time lot laugh particularly property."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
