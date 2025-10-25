@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Cooper",
+    "age": 4,
+    "address": {
+        "street": "Caldwell Land",
+        "city": "Lake Brian",
+        "state": "Wyoming",
+        "zip": "55547"
+    },
+    "contact": {
+        "phone": "(551)362-3576",
+        "servicePhone": "800214370"
+    },
+    "birthday": "2021-23-11",
+    "ip": "120.216.104.103",
+    "foo": "bar",
+    "profile": {
+        "about": "Sport benefit yet blue partner cup common. Necessary range consider where couple step. Apply next program perhaps interesting show sort economic.",
+        "bio": "Trouble same increase such should. Else our possible news.\nEnough several child draw within."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}

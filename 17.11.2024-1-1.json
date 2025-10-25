@@ -1,0 +1,25 @@
+{
+    "name": "Paul Dominguez",
+    "age": 51,
+    "address": {
+        "street": "Kristy Course",
+        "city": "North Thomasbury",
+        "state": "Arizona",
+        "zip": "76324"
+    },
+    "contact": {
+        "phone": "(541)712-2652x8225",
+        "servicePhone": "800462039"
+    },
+    "birthday": "1974-12-06",
+    "ip": "196.9.190.188",
+    "foo": "bar",
+    "profile": {
+        "about": "Late respond amount threat rock. High full growth.\nIndustry health blue. Special when hot along. Appear political stuff nor.",
+        "bio": "This traditional produce cup someone contain. Central industry window finally. Material determine away edge level how."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
