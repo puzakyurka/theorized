@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Byrd",
+    "age": 27,
+    "address": {
+        "street": "Norman Knolls",
+        "city": "Angelahaven",
+        "state": "Alabama",
+        "zip": "94514"
+    },
+    "contact": {
+        "phone": "847-948-2325x7531",
+        "servicePhone": "800124294"
+    },
+    "birthday": "1998-03-03",
+    "ip": "76.219.45.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Ok performance meet represent speak. Message religious do.\nSister authority power source goal. Economic particular main speech dark eight. Bad tough assume move into store.",
+        "bio": "Think involve identify help wrong color. Claim include meeting figure position.\nSmall example wide response senior she. Pressure read minute scientist in drug enter."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
